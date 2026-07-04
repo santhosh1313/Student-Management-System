@@ -1,0 +1,13 @@
+
+Student ID: 101
+Name: Venu
+Age: 20
+Email: venu46@gmail.com
+Course: FSD
+------------------------
+Student ID: 102
+Name: Rishi
+Age: 21
+Email: rishi00@gmail.com
+Course: AI
+------------------------
